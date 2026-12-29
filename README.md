@@ -234,9 +234,7 @@ git push origin feature/my-feature
 
 ## 📄 License
 
-TKScore is licensed under the **MIT License**.
-
-See [`LICENSE`](LICENSE) for the full license text.
+This project is licensed under the [`MIT LICENSE`](LICENSE)
 
 ## 💙 About
 
